@@ -1,0 +1,11 @@
+numpy
+scipy
+opencv-python
+Pillow
+rasterio
+matplotlib
+torch
+transformers
+plotly
+# Optional: interactive 3D window for Part 4 (visualize_3d.py --backend pyvista)
+pyvista

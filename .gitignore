@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Large videos (definitely exclude)
+*.mp4
+*.avi
+*.mov
+
+# Large datasets - EXCLUDE from Git
+input_images/*
+processed/*
+density_maps/*
+output_3d/*
+dem/*.tif
+
+# Keep folder structure
+!input_images/.gitkeep
+!processed/.gitkeep
+!density_maps/.gitkeep
+!dem/.gitkeep
+
+# Include ONLY small sample images for README/demo
+!input_images/sample_drone_image.jpg
+# Add more specific samples if <5MB each:
+# !input_images/example_1.jpg
+# !input_images/example_2.jpg
+
+# Include ONLY example outputs for README
+!processed/example_heatmap.jpg
+!processed/example_risk_map.png
+
+# Archived code
+archived/
+
+# Debug outputs (temporary)
+debug_output.png
+debug_report.txt
+
+# Generated 3D visualizations (can regenerate)
+*.html
+wildfire_risk_3d*.html
+
+# DEM visualization files (large, from OpenTopography)
+dem/visualizations/
